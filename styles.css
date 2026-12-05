@@ -20,3 +20,5 @@
 [data-reveal]{opacity:1;transform:none}
 .js [data-reveal]{opacity:0;transform:translateY(23px)}
 .js [data-reveal].revealed{opacity:1;transform:none}
+/* Collaboration and four-project catalogue */
+.project-footnote a{color:#a6d7ff;text-decoration:underline;text-underline-offset:3px}.collab-note{font-size:14px;line-height:1.7;color:#a9bad4;margin:16px 0}.collab-links{display:flex;flex-direction:column;gap:18px;align-items:flex-start}.collab-links .contact-button{width:100%;box-sizing:border-box}.collab-links .button-quiet{width:max-content}

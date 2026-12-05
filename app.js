@@ -6,7 +6,7 @@ const username = 'SebasLoadJs';
 const repositoryBase = `https://github.com/${username}/`;
 const projectData = {
   nyxlink: {
-    name: 'NyxLink', image: './assets/nyxlink-feature.svg', category: 'LIBRARY / AUDIO CLIENT', version: '0.1.0-dev.2 · development', number: '001',
+    name: 'NyxLink', image: './assets/nyxlink-feature.svg', category: 'LIBRARY / AUDIO CLIENT', version: {en:'5.3.0 · repository version',es:'5.3.0 · versión del repositorio'}, number: '001',
     tags: ['TYPESCRIPT', 'LAVALINK V4', 'NODELINK', 'AUDIO'], repo: 'NyxLink',
     description: {
       en: 'A TypeScript audio-client project for Discord bots. The repository includes source, tests, examples and backend integration work.',
@@ -14,30 +14,38 @@ const projectData = {
     }
   },
   oguri: {
-    name: 'OguriCap Bot', image: './assets/oguri-feature.svg', category: 'APP / MESSAGING AUTOMATION', version: '2.1.0 · repository version', number: '002',
+    name: 'OguriCap Bot', image: './assets/oguri-feature.svg', category: 'APP / MESSAGING AUTOMATION', version: {en:'Under improvement',es:'En mejora'}, number: '002',
     tags: ['NODE.JS', 'WHATSAPP', 'PLUGINS', 'FRONTEND'], repo: 'OguriCap-Bot',
     description: {
       en: 'A WhatsApp automation bot repository with plugins, backend services, an independent frontend and deployment configuration.',
       es: 'Proyecto de automatización para WhatsApp con plugins, servicios, frontend independiente y configuración de despliegue.'
     }
   },
-  konmi: {
-    name: 'KONMI BOT', image: './assets/konmi-feature.svg', category: 'PROJECT / BOT DEVELOPMENT', version: 'experimental repository', number: '003',
-    tags: ['BOT DEVELOPMENT', 'EXPERIMENTAL'], repo: 'KONMI-BOT-',
+  obey: {
+    name: 'OBEY', image: './assets/obey-feature.svg', category: 'APP / DISCORD + WEB', version: {en:'Migration in progress',es:'Migración en curso'}, number: '003',
+    tags: ['DISCORD', 'NYXLINK', 'REACT', 'HONO', 'MONGODB'], repo: 'OBEY-YOUR-MASTER',
     description: {
-      en: 'An additional bot-development project. Follow the source repository for its current implementation and status.',
-      es: 'Otro proyecto de desarrollo de bots. El repositorio contiene el código y permite consultar su estado actual.'
+      en: 'A multipurpose Discord bot inspired by Obey Your Master, with a web dashboard and synchronized music player. The migration is in progress; real-world voice and production acceptance remain to be verified.',
+      es: 'Bot multipropósito de Discord inspirado en Obey Your Master, con panel web y reproductor sincronizado. Está en migración; faltan validar voz real y aceptación en producción.'
+    }
+  },
+  melodia: {
+    name: 'MelodiaAPI', image: './assets/melodia-feature.svg', category: 'PLATFORM / DEVELOPER APIs', version: {en:'In development',es:'En desarrollo'}, number: '004',
+    tags: ['NODE.JS', 'OPENAPI', 'POSTGRESQL', 'REDIS', 'SDK'], repo: 'MelodiaAPI',
+    description: {
+      en: 'A multi-provider API platform for bots and applications, covering search, utilities and multimedia, with a developer portal, API documentation and asynchronous jobs.',
+      es: 'Plataforma de APIs multiproveedor para bots y aplicaciones: búsqueda, utilidades y multimedia, con portal para desarrolladores, documentación y tareas asíncronas.'
     }
   }
 };
 const translations = {
   en: {
     navAbout: 'About', navProjects: 'Projects', navLab: 'Lab', navContact: 'Contact',
-    heroDesc: "I write software for the parts you don't always see — audio systems, Discord applications, APIs and the tools that connect them.",
+    heroDesc: 'I create and coordinate software projects while learning development: audio systems, Discord and WhatsApp bots, and APIs.',
     explore: 'Explore selected work',
-    aboutLead: "I'm Sebas, a developer who enjoys making complicated systems feel understandable. I explore audio infrastructure, bot ecosystems, automation and developer tools.",
-    aboutBody: 'My work is shaped by curiosity: reading source code, experimenting with architecture and improving projects one iteration at a time. This portfolio is a window into that process.',
-    workIntro: 'Not just project names. Explore the architecture, code structure and problems behind each repository.',
+    aboutLead: "I'm Sebas, a project creator from Paraguay learning software development. I coordinate projects involving audio infrastructure, bots and APIs.",
+    aboutBody: 'I use AI-assisted tools while learning to read, test and maintain code. I work with contributors on project direction, documentation and improvements, and welcome technical feedback.',
+    workIntro: 'Four projects, different challenges. Explore the repositories and choose where you would like to contribute.',
     source: 'Source repository', architecture: 'Architecture notes',
     labIntro: "A simplified model of the NyxLink audio stack. The diagram explains component responsibilities; it isn't a claim about live traffic or deployment.",
     labOne: 'Modular responsibilities, predictable interfaces, and code that stays understandable as features evolve.',
@@ -45,15 +53,19 @@ const translations = {
     labThree: 'New ideas are research questions first, implementation decisions second.',
     toolkitIntro: 'Technologies that appear in my projects and current areas of exploration — not an invented proficiency score.',
     githubIntro: 'Public information fetched from GitHub when possible. No inflated activity charts or imaginary numbers.',
-    contactIntro: 'Interested in software, open source or audio systems? Explore the work and start a conversation through GitHub.'
+    contactIntro: "I'm looking for voluntary collaborators who enjoy building software together. Choose any of the four projects based on your interests and availability.",
+    collaborate: 'Collaborate with me', archive: 'Earlier project: KONMI ↗', chooseProject: 'CHOOSE A PROJECT', githubProfile: 'GitHub profile ↗',
+    collabRoles: 'Areas where help is welcome: technical guidance and code review, frontend, backend, testing, documentation and design. Contributions are voluntary; there is no paid position or fixed schedule.',
+    collabHow: 'To get involved, review a repository, open an issue where available or propose a pull request. For larger changes, coordinate before starting.',
+    projectGuide: 'Project documentation'
   },
   es: {
     navAbout: 'Sobre mí', navProjects: 'Proyectos', navLab: 'Laboratorio', navContact: 'Contacto',
-    heroDesc: 'Desarrollo software para lo que no siempre se ve: sistemas de audio, aplicaciones de Discord, API y las herramientas que los conectan.',
+    heroDesc: 'Creo y coordino proyectos de software mientras aprendo programación: sistemas de audio, bots de Discord y WhatsApp y APIs.',
     explore: 'Explorar proyectos',
-    aboutLead: 'Soy Sebas, un desarrollador interesado en hacer comprensibles los sistemas complejos. Exploro infraestructura de audio, bots, automatización y herramientas para desarrolladores.',
-    aboutBody: 'La curiosidad guía mi trabajo: estudiar código, experimentar con arquitectura y mejorar proyectos en cada iteración. Este portafolio muestra parte de ese proceso.',
-    workIntro: 'Mucho más que nombres de proyectos: explorá la arquitectura, organización del código y los problemas que aborda cada repositorio.',
+    aboutLead: 'Soy Sebas, creador de proyectos de Paraguay y estudiante de desarrollo de software. Coordino proyectos de infraestructura de audio, bots y APIs.',
+    aboutBody: 'Uso herramientas asistidas por IA mientras aprendo a leer, probar y mantener código. Trabajo con colaboradores en la dirección de los proyectos, documentación y mejoras, y valoro la retroalimentación técnica.',
+    workIntro: 'Cuatro proyectos, distintos desafíos. Explorá los repositorios y elegí dónde te gustaría contribuir.',
     source: 'Ver repositorio', architecture: 'Ver arquitectura',
     labIntro: 'Modelo simplificado de la arquitectura de audio de NyxLink. El esquema explica responsabilidades; no representa tráfico real ni un despliegue activo.',
     labOne: 'Responsabilidades modulares, interfaces predecibles y código comprensible a medida que crecen las funciones.',
@@ -61,7 +73,11 @@ const translations = {
     labThree: 'Las nuevas ideas empiezan como preguntas de investigación y luego se convierten en decisiones de implementación.',
     toolkitIntro: 'Tecnologías presentes en mis proyectos e intereses actuales, sin atribuirme puntuaciones inventadas.',
     githubIntro: 'Datos públicos obtenidos de GitHub cuando están disponibles, sin estadísticas ni gráficos ficticios.',
-    contactIntro: '¿Te interesan el software, el código abierto o los sistemas de audio? Explorá los proyectos y contactame por GitHub.'
+    contactIntro: 'Busco colaboradores voluntarios con ganas de construir software en equipo. Elegí cualquiera de los cuatro proyectos según tus intereses y disponibilidad.',
+    collaborate: 'Colaborá conmigo', archive: 'Proyecto anterior: KONMI ↗', chooseProject: 'ELEGÍ UN PROYECTO', githubProfile: 'Perfil de GitHub ↗',
+    collabRoles: 'Áreas donde necesitamos ayuda: orientación técnica y revisión de código, frontend, backend, pruebas, documentación y diseño. La colaboración es voluntaria, sin puesto remunerado ni horario fijo.',
+    collabHow: 'Para participar, revisá un repositorio, abrí un issue donde esté disponible o proponé un pull request. Para cambios grandes, coordinemos antes de empezar.',
+    projectGuide: 'Documentación del proyecto'
   }
 };
 const cacheLang = (()=>{try {return localStorage.getItem('sebas_site_lang')} catch {return null}})();
@@ -80,11 +96,12 @@ function showProject(key, focus=false){
     const active=tab.dataset.project===key; tab.classList.toggle('active',active);tab.setAttribute('aria-selected',String(active));tab.tabIndex=active?0:-1;
   });
   const stage=$('#project-stage');stage.setAttribute('aria-labelledby',`tab-${key}`);
-  $('#stage-title').textContent=info.name;$('#stage-category').textContent=info.category;$('#stage-version').textContent=info.version;
-  $('#stage-number').textContent=`PROJECT ${info.number} — 003`;$('#stage-description').textContent=info.description[lang];
+  $('#stage-title').textContent=info.name;$('#stage-category').textContent=info.category;$('#stage-version').textContent=info.version[lang];
+  $('#stage-number').textContent=`PROJECT ${info.number} — ${String(Object.keys(projectData).length).padStart(3,'0')}`;$('#stage-description').textContent=info.description[lang];
   const image=$('#stage-image');image.src=info.image;image.alt=`${info.name} — graphic project illustration`;
   const tags=$('#stage-chips'); tags.replaceChildren();info.tags.forEach(value=>{const span=document.createElement('span');span.textContent=value;tags.appendChild(span)});
   $('#stage-repo').href=repositoryBase+info.repo;
+  const details=$('#stage-details-link'); details.href=key==='nyxlink'?'#lab':repositoryBase+info.repo+'#readme'; details.querySelector('span').textContent=translations[lang][key==='nyxlink'?'architecture':'projectGuide'];
   if(focus)stage.focus({preventScroll:true});
 }
 $$('.project-tab').forEach(tab=>{
@@ -109,7 +126,7 @@ const commands=[
   {name:'Home / overview',link:'#top'}, {name:'About / Sebas',link:'#about'},
   {name:'Projects / project explorer',link:'#work'}, {name:'NyxLink · GitHub',link:repositoryBase+'NyxLink'},
   {name:'OguriCap Bot · GitHub',link:repositoryBase+'OguriCap-Bot'},
-  {name:'KONMI BOT · GitHub',link:repositoryBase+'KONMI-BOT-'},
+  {name:'OBEY · GitHub',link:repositoryBase+'OBEY-YOUR-MASTER'}, {name:'MelodiaAPI · GitHub',link:repositoryBase+'MelodiaAPI'}, {name:'KONMI · archive',link:repositoryBase+'KONMI-BOT-'},
   {name:'Architecture / NyxLink',link:'#lab'}, {name:'Technology / toolkit',link:'#toolkit'},
   {name:'GitHub signal / activity',link:'#github'}, {name:'Connect',link:'#connect'}
 ];
