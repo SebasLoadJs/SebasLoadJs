@@ -6,7 +6,7 @@
 
 <br />
 
-**` 𝚂𝚎𝚋𝚊𝚜 `** &nbsp; **·** &nbsp; `DEVELOPER / OPEN SOURCE / PARAGUAY`
+**` 𝚂𝚎𝚋𝚊𝚜 `** &nbsp; **·** &nbsp; `PROJECT CREATOR / PRODUCT LEAD / PARAGUAY`
 
 <br />
 
@@ -30,26 +30,25 @@
 
 ### Hey, I'm Sebas. <code>↗</code>
 
-Soy **Sebas**, desarrollador de Paraguay. Exploro la arquitectura detrás de aplicaciones de Discord, clientes de audio, automatizaciones, APIs y herramientas para desarrolladores.
+Soy **Sebas**, Project Creator & Product Lead de Paraguay. Defino la visión, las funcionalidades y la identidad de proyectos de software; coordino colaboradores voluntarios y valido la experiencia de producto.
 
-I enjoy working with the less visible parts of software: **systems, integrations, developer experience and maintainable architecture**.
+I define product direction and priorities, review designs, test user-facing features and coordinate contributors. I am learning programming with AI-assisted tools; developers lead architecture and technical implementation.
 
 Más que una lista de tecnologías, este perfil reúne proyectos reales, su código y las decisiones técnicas que vale la pena estudiar.
 
 </td>
 <td width="42%" valign="top">
 
-**`developer.config.ts`**
+**`product.config.ts`**
 
-<pre><code>const developer = {
+<pre><code>const product = {
   name: "Sebas",
   location: "Paraguay",
-  focus: [
-    "audio systems",
-    "Discord ecosystem",
-    "software architecture",
-    "developer tooling"
+  roles: [
+    "Project Creator",
+    "Product Lead / Product Owner"
   ],
+  focus: ["vision", "UX", "coordination", "validation"],
   approach: "research → build → refine"
 } as const;</code></pre>
 
@@ -58,6 +57,15 @@ Más que una lista de tecnologías, este perfil reúne proyectos reales, su cód
 </table>
 
 <br />
+
+### My responsibilities / Mis responsabilidades
+
+| Role | Responsibility |
+|:--|:--|
+| Project Creator | Vision, purpose and ideas / Visión, propósito e ideas |
+| Product Lead / Product Owner | Requirements, priorities and product approval / Requisitos, prioridades y aprobación |
+| Creative direction & UX | Visual identity and interface feedback / Identidad visual y revisión de interfaces |
+| Team coordination & product testing | Coordinate contributors and validate user flows / Coordinar colaboradores y validar flujos |
 
 <img src="./assets/section-02.svg" width="100%" alt="02 / Featured projects" />
 
@@ -89,15 +97,22 @@ Más que una lista de tecnologías, este perfil reúne proyectos reales, su cód
 </td>
 </tr>
 <tr>
-<td colspan="2" align="center" valign="top">
-  <a href="https://github.com/SebasLoadJs/KONMI-BOT-"><img src="./assets/konmi-feature.svg" width="55%" alt="KONMI Bot project artwork" /></a>
-  <h3>03 — KONMI BOT</h3>
-  <p>Another part of my bot-development experiments. Consult the public repository for the implementation and its current state.</p>
-  <p><code>Bot</code> <code>Experimental</code></p>
-  <p><a href="https://github.com/SebasLoadJs/KONMI-BOT-"><strong>Explore repository ↗</strong></a></p>
+<td width="50%" valign="top">
+  <a href="https://github.com/SebasLoadJs/OBEY-YOUR-MASTER"><img src="./assets/obey-feature.svg" width="100%" alt="OBEY project illustration" /></a>
+  <h3>03 — OBEY</h3>
+  <p>Discord multipurpose bot inspired by Obey Your Master, with a web dashboard and synchronized music player. Migration in progress.</p>
+  <p><a href="https://github.com/SebasLoadJs/OBEY-YOUR-MASTER"><strong>Explore repository ↗</strong></a></p>
+</td>
+<td width="50%" valign="top">
+  <a href="https://github.com/SebasLoadJs/MelodiaAPI"><img src="./assets/melodia-feature.svg" width="100%" alt="MelodiaAPI project illustration" /></a>
+  <h3>04 — MelodiaAPI</h3>
+  <p>Multi-provider APIs for bots and applications, with developer documentation and asynchronous jobs.</p>
+  <p><a href="https://github.com/SebasLoadJs/MelodiaAPI"><strong>Explore repository ↗</strong></a></p>
 </td>
 </tr>
 </table>
+
+Earlier project / Proyecto anterior: [KONMI Bot](https://github.com/SebasLoadJs/KONMI-BOT-).
 
 <br />
 
@@ -123,9 +138,9 @@ NyxLink/
 └── tsconfig.json    TypeScript configuration
 ```
 
-Current package metadata: `0.1.0-dev.2`; Node.js `>=22.12.0`. Documentation covers playback, track metadata, player and node management. Features remain subject to testing and development status.
+Current package metadata: `5.3.0`; Node.js `>=22.12.0`. Documentation covers playback, track metadata, player and node management. Features remain subject to testing and development status.
 
-[Source](https://github.com/SebasLoadJs/NyxLink) · [Tests](https://github.com/SebasLoadJs/NyxLink/tree/v5.2/tests) · [Examples](https://github.com/SebasLoadJs/NyxLink/tree/v5.2/examples)
+[Source](https://github.com/SebasLoadJs/NyxLink) · [Tests](https://github.com/SebasLoadJs/NyxLink/tree/v5.3/tests) · [Examples](https://github.com/SebasLoadJs/NyxLink/tree/v5.3/examples)
 
 </details>
 
@@ -183,7 +198,7 @@ OguriCap-Bot/
 
 <br />
 
-### The way I approach development
+### What I value in development
 
 | Discipline | What matters |
 |:--|:--|
@@ -202,6 +217,8 @@ OguriCap-Bot/
 ### Explore the work beyond this README.
 
 This profile is the index. The portfolio contains more context, an interactive project explorer and public GitHub data when the API is available.
+
+Voluntary collaborators are welcome in any of the four projects: technical guidance, code review, frontend, backend, testing, documentation and design. Choose according to your interests and availability. Contributions are not paid positions; credit and recognition are provided for accepted contributions.
 
 <br />
 

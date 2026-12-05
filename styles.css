@@ -22,3 +22,6 @@
 .js [data-reveal].revealed{opacity:1;transform:none}
 /* Collaboration and four-project catalogue */
 .project-footnote a{color:#a6d7ff;text-decoration:underline;text-underline-offset:3px}.collab-note{font-size:14px;line-height:1.7;color:#a9bad4;margin:16px 0}.collab-links{display:flex;flex-direction:column;gap:18px;align-items:flex-start}.collab-links .contact-button{width:100%;box-sizing:border-box}.collab-links .button-quiet{width:max-content}
+
+/* Product responsibilities */
+.roles-block{margin-top:54px}.roles-block>h3{font:600 12px var(--mono);letter-spacing:.1em;color:#a6d7ff;margin:0 0 18px}.roles-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border:1px solid #385075;gap:1px;background:#385075}.roles-grid article{background:#0c1427;padding:24px 26px;min-width:0}.roles-grid article>span{font:11px var(--mono);color:#86cfff}.roles-grid h4{font:700 19px/1.3 var(--display);margin:12px 0 8px;color:#edf7ff}.roles-grid p{font-size:14px;line-height:1.7;color:#a9bad4;margin:0}.hero-meta strong{line-height:1.5}@media(max-width:640px){.roles-grid{grid-template-columns:1fr}.roles-grid article{padding:20px}.roles-block{margin-top:35px}}

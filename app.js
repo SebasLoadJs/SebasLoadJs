@@ -41,10 +41,10 @@ const projectData = {
 const translations = {
   en: {
     navAbout: 'About', navProjects: 'Projects', navLab: 'Lab', navContact: 'Contact',
-    heroDesc: 'I create and coordinate software projects while learning development: audio systems, Discord and WhatsApp bots, and APIs.',
+    heroDesc: 'I define the vision, product direction and experience of software projects, coordinate volunteer collaborators and learn development along the way.',
     explore: 'Explore selected work',
-    aboutLead: "I'm Sebas, a project creator from Paraguay learning software development. I coordinate projects involving audio infrastructure, bots and APIs.",
-    aboutBody: 'I use AI-assisted tools while learning to read, test and maintain code. I work with contributors on project direction, documentation and improvements, and welcome technical feedback.',
+    aboutLead: "I'm Sebas, a Project Creator and Product Lead from Paraguay. I define what we build, why it matters and how the experience should feel.",
+    aboutBody: 'I coordinate volunteer contributions, define requirements and review designs and functionality. Developers lead technical implementation and architecture; I am learning programming with AI-assisted tools.',
     workIntro: 'Four projects, different challenges. Explore the repositories and choose where you would like to contribute.',
     source: 'Source repository', architecture: 'Architecture notes',
     labIntro: "A simplified model of the NyxLink audio stack. The diagram explains component responsibilities; it isn't a claim about live traffic or deployment.",
@@ -57,14 +57,19 @@ const translations = {
     collaborate: 'Collaborate with me', archive: 'Earlier project: KONMI ↗', chooseProject: 'CHOOSE A PROJECT', githubProfile: 'GitHub profile ↗',
     collabRoles: 'Areas where help is welcome: technical guidance and code review, frontend, backend, testing, documentation and design. Contributions are voluntary; there is no paid position or fixed schedule.',
     collabHow: 'To get involved, review a repository, open an issue where available or propose a pull request. For larger changes, coordinate before starting.',
-    projectGuide: 'Project documentation'
+    projectGuide: 'Project documentation',
+    mastRole: 'PROJECT CREATOR / PRODUCT LEAD · PARAGUAY', roleLabel: '[ MY ROLE ]', roleCore: 'ROLE', rolesHeading: 'MY RESPONSIBILITIES',
+    roleCreator: 'Define the original idea, purpose and long-term vision for each project.',
+    roleProduct: 'Define features, prioritize work, review requirements and validate product outcomes.',
+    roleCreativeTitle: 'Creative direction & UX', roleCreative: 'Set visual identity and experience goals; review interfaces and provide feedback.',
+    roleTeamTitle: 'Team coordination & product testing', roleTeam: 'Coordinate contributors, test user flows and approve functionality. Technical decisions and code reviews belong to qualified developers.'
   },
   es: {
     navAbout: 'Sobre mí', navProjects: 'Proyectos', navLab: 'Laboratorio', navContact: 'Contacto',
-    heroDesc: 'Creo y coordino proyectos de software mientras aprendo programación: sistemas de audio, bots de Discord y WhatsApp y APIs.',
+    heroDesc: 'Defino la visión, dirección de producto y experiencia de proyectos de software, coordino colaboradores voluntarios y aprendo programación en el proceso.',
     explore: 'Explorar proyectos',
-    aboutLead: 'Soy Sebas, creador de proyectos de Paraguay y estudiante de desarrollo de software. Coordino proyectos de infraestructura de audio, bots y APIs.',
-    aboutBody: 'Uso herramientas asistidas por IA mientras aprendo a leer, probar y mantener código. Trabajo con colaboradores en la dirección de los proyectos, documentación y mejoras, y valoro la retroalimentación técnica.',
+    aboutLead: 'Soy Sebas, creador de proyectos y responsable de producto de Paraguay. Defino qué construimos, por qué importa y cómo debería sentirse la experiencia.',
+    aboutBody: 'Coordino contribuciones voluntarias, defino requisitos y reviso diseños y funcionalidades. Los desarrolladores lideran la implementación técnica y arquitectura; estoy aprendiendo programación con herramientas asistidas por IA.',
     workIntro: 'Cuatro proyectos, distintos desafíos. Explorá los repositorios y elegí dónde te gustaría contribuir.',
     source: 'Ver repositorio', architecture: 'Ver arquitectura',
     labIntro: 'Modelo simplificado de la arquitectura de audio de NyxLink. El esquema explica responsabilidades; no representa tráfico real ni un despliegue activo.',
@@ -77,7 +82,12 @@ const translations = {
     collaborate: 'Colaborá conmigo', archive: 'Proyecto anterior: KONMI ↗', chooseProject: 'ELEGÍ UN PROYECTO', githubProfile: 'Perfil de GitHub ↗',
     collabRoles: 'Áreas donde necesitamos ayuda: orientación técnica y revisión de código, frontend, backend, pruebas, documentación y diseño. La colaboración es voluntaria, sin puesto remunerado ni horario fijo.',
     collabHow: 'Para participar, revisá un repositorio, abrí un issue donde esté disponible o proponé un pull request. Para cambios grandes, coordinemos antes de empezar.',
-    projectGuide: 'Documentación del proyecto'
+    projectGuide: 'Documentación del proyecto',
+    mastRole: 'CREADOR DE PROYECTOS / PRODUCT LEAD · PARAGUAY', roleLabel: '[ MI ROL ]', roleCore: 'ROL', rolesHeading: 'MIS RESPONSABILIDADES',
+    roleCreator: 'Definir la idea original, el propósito y la visión a largo plazo de cada proyecto.',
+    roleProduct: 'Definir funcionalidades, priorizar tareas, revisar requisitos y validar los resultados del producto.',
+    roleCreativeTitle: 'Dirección creativa y UX', roleCreative: 'Definir identidad visual y objetivos de experiencia; revisar interfaces y aportar feedback.',
+    roleTeamTitle: 'Coordinación y pruebas de producto', roleTeam: 'Coordinar colaboradores, probar flujos de usuario y aprobar funcionalidades. Las decisiones técnicas y revisiones de código corresponden a desarrolladores cualificados.'
   }
 };
 const cacheLang = (()=>{try {return localStorage.getItem('sebas_site_lang')} catch {return null}})();
